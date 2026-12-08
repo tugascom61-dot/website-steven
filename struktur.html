@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cara Kerja & Struktur Folder Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>CARA KERJA HTML & CSS</h1>
+        <p>Menghubungkan File HTML dan CSS dalam Satu Proyek Website</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Beranda</a>
+        <a href="html.html">Materi HTML</a>
+        <a href="css.html">Materi CSS</a>
+        <a href="struktur.html">Cara Kerja</a>
+        <a href="profil.html">Profil</a>
+    </nav>
+
+    <section class="materi">
+        <h2>Langkah Menghubungkan HTML dengan CSS Eksternal</h2>
+        <ul>
+            <li><strong>1. Simpan dalam Satu Folder:</strong> Pastikan seluruh file <code>.html</code> (seperti <code>index.html</code>) dan file <code>style.css</code> disimpan di dalam folder proyek yang sama.</li>
+            <li><strong>2. Tambahkan Tag Link di &lt;head&gt;:</strong> Tuliskan kode <code>&lt;link rel="stylesheet" href="style.css"&gt;</code> di bagian kepala setiap halaman HTML.</li>
+            <li><strong>3. Gunakan Class untuk Gaya Khusus:</strong> Berikan atribut <code>class="kartu"</code> pada tag HTML lalu panggil di CSS menggunakan tanda titik <code>.kartu { ... }</code> agar satu aturan gaya bisa dipakai berkali-kali.</li>
+        </ul>
+    </section>
+
+    <section class="materi">
+        <h2>Keuntungan Menggunakan CSS Eksternal</h2>
+        <p>Dengan memisahkan kode desain ke dalam satu file <strong>style.css</strong>, kita cukup mengubah warna atau ukuran huruf di satu tempat saja dan tampilan seluruh halaman website (Beranda, Materi, Profil) akan otomatis ikut berubah secara seragam.</p>
+    </section>
+
+    <footer>
+        <p>2026 Website TIK - HTML & CSS Dasar</p>
+    </footer>
+</body>
+</html>
